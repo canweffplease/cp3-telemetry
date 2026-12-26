@@ -15,6 +15,8 @@
 #### Example
  - most significant byte is stored at lowest memory address
  - 0x12345678 would be stored like this
+ | Label | | | | |
+ |-------|-|-|-|-|
  | Address | 00 | 01 | 02 | 03 |
  | Data | 12 | 34 | 56 | 78 |
 ### Little-endian (LE)
